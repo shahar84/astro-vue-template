@@ -1,0 +1,11 @@
+{
+  "files.associations": {
+    "*.mdx": "markdown"
+  },
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[astro]": {
+    "editor.defaultFormatter": "astro-build.astro-vscode"
+  },
+  "stylelint.validate": ["css", "scss", "astro"]
+}
